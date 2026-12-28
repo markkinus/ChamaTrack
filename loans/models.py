@@ -33,3 +33,15 @@ class Loan(models.Model):
 
     def __str__(self):
         return f"{self.borrower.username} - KSh {self.amount} ({self.status})"
+
+# represents a repayment made towards a loan
+class LoanRepayment(models.Model):
+    loan = models.ForeignKey(Loan, on_delete=models.PROTECT, related_name='repayments')
+    amount = models.DecimalField(max_digits=12, decimal_places=2, validators=[MinValueValidator(0.01)])
+    payment_date = models.DateField()
+    
+    # the date and time when the repayment record was created
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return f"Repayment of KSh {self.amount} for Loan ID {self.loan.id} on {self.payment_date}"
