@@ -27,8 +27,8 @@ class Loan(models.Model):
     repayment_period = models.PositiveIntegerField(help_text="Repayment period in months", validators=[MinValueValidator(1)])
     status = models.CharField(max_length=20, choices=STATUS_CHOICES, default='pending')
     application_date = models.DateTimeField(auto_now_add=True)
-    approval_date = models.DateTimeField(null=True, blank=True)
-    disbursement_date = models.DateTimeField(null=True, blank=True)
+    approval_date = models.DateField(null=True, blank=True)
+    disbursement_date = models.DateField(null=True, blank=True)
     due_date = models.DateField(null=True, blank=True)
 
     def __str__(self):
