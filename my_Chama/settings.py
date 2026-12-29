@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     'chamas',
     'contributions',
     'loans',
+    'expenses',
 ]
 
 MIDDLEWARE = [
