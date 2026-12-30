@@ -13,4 +13,4 @@ class ContributionAdmin(admin.ModelAdmin):
     list_filter = ('chama', 'member', 'payment_method', 'status')
     
     # fields that administrators can search by in the admin list view
-    search_fields = ('member__username', 'reference')
+    search_fields = ('member__email', 'reference')

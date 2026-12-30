@@ -6,4 +6,4 @@ from .models import *
 class MessageAdmin(admin.ModelAdmin):
     list_display = ('id', 'chama', 'sender', 'content', 'created_at')
     list_filter = ('chama', 'sender', 'created_at')
-    search_fields = ('sender__username', 'content')
+    search_fields = ('sender__email', 'content')

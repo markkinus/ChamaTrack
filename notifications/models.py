@@ -24,4 +24,4 @@ class Notification(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     
     def __str__(self):
-        return f"Notification {self.id} for {self.recipient.username}: {self.title}"
+        return f"Notification {self.id} for {self.recipient.email}: {self.title}"

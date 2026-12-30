@@ -29,4 +29,4 @@ class Contribution(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     
     def __str__(self):
-        return f"{self.member.username} - {self.amount} - {self.payment_method} - {self.status}"
+        return f"{self.member.email} - {self.amount} - {self.payment_method} - {self.status}"

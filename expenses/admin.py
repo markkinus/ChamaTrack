@@ -6,4 +6,4 @@ from .models import *
 class ExpenseAdmin(admin.ModelAdmin):
     list_display = ('id', 'title', 'amount', 'category', 'date_incurred', 'chama', 'recorded_by')
     list_filter = ('category', 'date_incurred', 'chama')
-    search_fields = ('title', 'description', 'chama__name', 'recorded_by__username')
+    search_fields = ('title', 'description', 'chama__name', 'recorded_by__email')

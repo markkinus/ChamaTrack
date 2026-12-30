@@ -142,3 +142,11 @@ MAILERS = {
 }
 
 AUTH_USER_MODEL = 'accounts.User'
+
+# Django REST Framework settings
+REST_FRAMEWORK = {
+    # requires authentication for all API endpoints by default
+    'DEFAULT_PERMISSION_CLASSES': [
+        'rest_framework.permissions.IsAuthenticated',
+    ],
+}

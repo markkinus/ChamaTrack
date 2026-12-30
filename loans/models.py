@@ -32,7 +32,7 @@ class Loan(models.Model):
     due_date = models.DateField(null=True, blank=True)
 
     def __str__(self):
-        return f"{self.borrower.username} - KSh {self.amount} ({self.status})"
+        return f"{self.borrower.email} - KSh {self.amount} ({self.status})"
 
 # represents a repayment made towards a loan
 class LoanRepayment(models.Model):
