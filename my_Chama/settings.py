@@ -47,6 +47,7 @@ INSTALLED_APPS = [
     'notifications',
     'messaging',
     'reports',
+    'rest_framework',
 ]
 
 MIDDLEWARE = [
